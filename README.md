@@ -41,7 +41,7 @@ I’m a passionate Data Science enthusiast from Delhi with hands-on skills in Ja
 ## 📊 GitHub Stats
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=ngmodz&theme=dark&show_icons=true&count_private=true"
+    src="https://github-readme-stats.vercel.app/api?username=ngmodz&theme=dark&show_icons=true&include_all_commits=true"
     alt="Nishant Kumar's GitHub Stats"
   />
   <img
