@@ -10,17 +10,9 @@ I’m a passionate Data Science enthusiast from Delhi with hands-on skills in Ja
 
 ---
 
-## 🌐 Socials:
+## 🌐 Socials
 <p align="center">
-  <a href="https://www.instagram.com/_nishantgrewal/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="https://www.linkedin.com/in/nishant-k-6b164234b/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:nishantgrewal2005@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+  <a href="https://www.instagram.com/_nishantgrewal/" target="_blank" rel="noopener noreferrer"><img src="https://skillicons.dev/icons?i=instagram&theme=dark" alt="Instagram" width="44" height="44" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/nishant-k-6b164234b/" target="_blank" rel="noopener noreferrer"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" alt="LinkedIn" width="44" height="44" /></a>&nbsp;&nbsp;<a href="mailto:nishantgrewal2005@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" alt="Email" width="44" height="44" /></a>
 </p>
 
 ---
