@@ -1,51 +1,50 @@
 <div align="center">
-  <h1>Hi, I’m Nishant Kumar 👋</h1>
-  <p>🚀 Aspiring Data Scientist | ML &amp; Deep Learning Enthusiast | BCA (AI &amp; DS), Delhi</p>
+  <h1>Hi, I'm Nishant Kumar</h1>
+  <p><strong>AI/ML &amp; Full-Stack Builder</strong> · BCA (AI &amp; Data Science), Delhi</p>
+  <p>Building fast web platforms, applied ML systems, and developer tools with TypeScript, Next.js, and Python.</p>
+  <p>
+    <a href="https://www.linkedin.com/in/nishant-k-6b164234b/" target="_blank" rel="noopener noreferrer">
+      <img src="https://img.shields.io/badge/LinkedIn-161B22?style=flat-square&logo=linkedin&logoColor=58A6FF" alt="LinkedIn" />
+    </a>
+    <a href="mailto:nishantgrewal2005@gmail.com">
+      <img src="https://img.shields.io/badge/Email-161B22?style=flat-square&logo=gmail&logoColor=F78166" alt="Email" />
+    </a>
+    <a href="https://www.instagram.com/_nishantgrewal/" target="_blank" rel="noopener noreferrer">
+      <img src="https://img.shields.io/badge/Instagram-161B22?style=flat-square&logo=instagram&logoColor=E4405F" alt="Instagram" />
+    </a>
+  </p>
 </div>
 
 ---
 
-## 🧑‍💻 About Me
-I’m a passionate Data Science enthusiast from Delhi with hands-on skills in Java, Python, C++, HTML/CSS/JavaScript, and Power BI. I leverage Machine Learning & Deep Learning to turn raw data into actionable insights and compelling visualizations.
+### Featured Work
+
+| Project | What it does | Stack |
+| :--- | :--- | :--- |
+| **Rankora** | High-performance mock test &amp; analytics engine with state recovery and AI evaluation | `Next.js` `TypeScript` `Supabase` `Groq` |
+| **AapkaStay** | PG &amp; tenant management SaaS for room occupancy, rent tracking, and financial reports | `Next.js` `Firebase` `Tailwind CSS` |
+| **DigiDoctor** | AI crop disease diagnosis and multilingual advisory platform for farmers | `Expo` `FastAPI` `MongoDB` `Docker` |
+| **StudyFlow** | Focused study planning and progress analytics web app | `React` `TypeScript` `Vite` `Firebase` |
+| [**Hand Gesture PPT Controller**](https://github.com/ngmodz/hand-gesture-ppt-controller) | Real-time touchless slide navigation using webcam hand tracking | `Python` `OpenCV` `MediaPipe` |
 
 ---
 
-## 🌐 Socials:
+### Tech Stack
+
 <p align="center">
-  <a href="https://www.instagram.com/_nishantgrewal/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="https://www.linkedin.com/in/nishant-k-6b164234b/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:nishantgrewal2005@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=python,ts,js,cpp,java,nextjs,react,tailwind,fastapi,nodejs,postgres,supabase,firebase,mongodb,docker,git&perline=8&theme=dark" alt="Tech Stack" />
 </p>
+
+- **Languages:** Python, TypeScript, JavaScript, C++, Java, SQL
+- **Frontend &amp; Mobile:** Next.js, React, Tailwind CSS, React Native (Expo)
+- **Backend, Data &amp; AI:** FastAPI, Node.js, Supabase (PostgreSQL), Firebase, MongoDB, Power BI
 
 ---
 
-## 🛠️ Tech Stack
-<p align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=power-bi&logoColor=white" alt="Power BI" />
-</p>
+### GitHub Activity
 
----
-
-## 📊 GitHub Stats
+<!-- STATS_CARDS_START -->
 <p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=ngmodz&theme=dark&show_icons=true&include_all_commits=true"
-    alt="Nishant Kumar's GitHub Stats"
-  />
-  <img
-    src="./assets/github-streak.svg"
-    alt="GitHub Streak"
-  />
+  <img src="./assets/github-streak.svg" alt="Nishant Kumar's GitHub Streak" />
 </p>
+<!-- STATS_CARDS_END -->
